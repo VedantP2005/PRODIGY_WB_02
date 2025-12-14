@@ -1,0 +1,86 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* PAGE BACKGROUND */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* STOPWATCH CONTAINER */
+.stopwatch-container {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* TITLE */
+.stopwatch-container h1 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* DISPLAY */
+.display {
+    font-size: 48px;
+    color: #ffe600;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+/* BUTTON CONTAINER */
+.buttons {
+    display: flex;
+    justify-content: center;   /* Center buttons horizontally */
+    gap: 12px;                 /* Equal spacing between buttons */
+    margin-bottom: 20px;
+    flex-wrap: wrap;           /* Wrap nicely on smaller screens */
+}
+
+/* BUTTON STYLE */
+button {
+    padding: 12px 18px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    min-width: 90px;           /* Same width for all buttons */
+    transition: all 0.3s ease;
+}
+
+/* BUTTON COLORS */
+button:nth-child(1) { background: #00c853; color: white; }
+button:nth-child(2) { background: #ffab00; color: white; }
+button:nth-child(3) { background: #d50000; color: white; }
+button:nth-child(4) { background: #2962ff; color: white; }
+
+/* HOVER EFFECT */
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px white;
+}
+
+/* LAPS */
+#laps {
+    list-style: none;
+    max-height: 120px;
+    overflow-y: auto;
+    color: white;
+}
+
+#laps li {
+    padding: 4px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
